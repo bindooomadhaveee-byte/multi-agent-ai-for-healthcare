@@ -1,0 +1,3 @@
+# Optional — only needed if you want agents to use real Claude calls
+# instead of the built-in rule-based logic.
+anthropic>=0.40.0
